@@ -1,0 +1,14 @@
+cenario,alpha,g_C
+uniforme,0.0,-45.0
+uniforme,1.0,-27.730961334924956
+uniforme,2.0,-10.461922669849912
+uniforme,4.0,24.07615466030019
+central,0.0,-45.0
+central,1.0,22.981774277663703
+periferico,0.0,-45.0
+periferico,1.0,8.539862736164054
+dois_separados,0.0,-45.0
+dois_separados,1.0,-5.065049974538653
+dois_separados,2.0,34.869900050922695
+dois_proximos,0.0,-45.0
+dois_proximos,1.0,14.820777759237956

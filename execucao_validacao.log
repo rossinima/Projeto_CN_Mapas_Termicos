@@ -1,0 +1,42 @@
+test_busca_de_zeros (test_modelo.TesteModelo.test_busca_de_zeros) ... ok
+test_limite_iteracoes (test_modelo.TesteModelo.test_limite_iteracoes) ... ok
+test_linearidade_e_localizacao (test_modelo.TesteModelo.test_linearidade_e_localizacao) ... ok
+test_matriz_esparsa_e_positiva (test_modelo.TesteModelo.test_matriz_esparsa_e_positiva) ... ok
+test_matriz_estencil (test_modelo.TesteModelo.test_matriz_estencil) ... ok
+test_metodos_mesma_solucao (test_modelo.TesteModelo.test_metodos_mesma_solucao) ... ok
+test_ordem_espacial (test_modelo.TesteModelo.test_ordem_espacial) ... ok
+test_potencia_e_fluxo (test_modelo.TesteModelo.test_potencia_e_fluxo) ... ok
+test_raios_espectrais (test_modelo.TesteModelo.test_raios_espectrais) ... ok
+test_raiz_termica (test_modelo.TesteModelo.test_raiz_termica) ... ok
+test_solucao_constante (test_modelo.TesteModelo.test_solucao_constante) ... ok
+test_solucao_discreta_manufaturada (test_modelo.TesteModelo.test_solucao_discreta_manufaturada) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.114s
+
+OK
+MMS n=  7: erro=1.295075e-02; ordem=; kappa=25.274
+  Jacobi: 233 it.; 0.0053 s
+  Gauss-Seidel: 121 it.; 0.0043 s
+  SOR: 30 it.; 0.0011 s
+MMS n= 15: erro=3.218964e-03; ordem=2.0083667395264797; kappa=103.087
+  Jacobi: 950 it.; 0.0306 s
+  Gauss-Seidel: 493 it.; 0.0221 s
+  SOR: 61 it.; 0.0025 s
+MMS n= 31: erro=8.035777e-04; ordem=2.002087242823707; kappa=414.345
+  Jacobi: 3817 it.; 0.1155 s
+  Gauss-Seidel: 1981 it.; 0.1446 s
+  SOR: 126 it.; 0.0094 s
+MMS n= 63: erro=2.008218e-04; ordem=2.000521533820156; kappa=1659.380
+  Jacobi: 15284 it.; 0.8571 s
+  Gauss-Seidel: 7930 it.; 1.5047 s
+  SOR: 259 it.; 0.0552 s
+MMS n=127: erro=5.020092e-05; ordem=2.0001303663686127; kappa=6639.518
+Estudo de tolerâncias concluído.
+Cenários térmicos n=31: balanço de potência validado.
+Cenários térmicos n=63: balanço de potência validado.
+Cenários térmicos n=127: balanço de potência validado.
+Cenários térmicos n=255: balanço de potência validado.
+Potências-limite: bissecção e secante verificadas por solução linear de referência.
+11 figuras geradas em /mnt/data/Projeto_CN_Mapas_Termicos/resultados/figuras
+Projeto concluído: testes, experimentos e figuras validados.
