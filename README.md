@@ -6,11 +6,11 @@ Projeto final de Cálculo Numérico — ICT/UNIFESP. Professor Luiz Leduino de S
 
 Estudar a distribuição estacionária de temperatura em um modelo bidimensional de chip, por diferenças finitas, comparando erro espacial, condicionamento, métodos lineares e custo computacional. A potência-limite é estimada por busca de zeros para diferentes distribuições espaciais de potência.
 
-O modelo é **didático e idealizado**, não representa uma GPU comercial específica. Não deve ser utilizado como limite operacional de hardware. A dissipação ocorre apenas por contornos laterais isotérmicos, sem representar encapsulamento, convecção, resistência de interface, resfriamento vertical ou realimentação da potência com a temperatura.
+O modelo não representa uma GPU comercial específica e não deve ser utilizado como limite operacional de hardware. A dissipação ocorre apenas por contornos laterais isotérmicos, sem representar encapsulamento, convecção, resistência de interface, resfriamento vertical ou realimentação da potência com a temperatura.
 
 ## Como executar
 
-Requer Python 3.12 ou superior (validado inicialmente em Python 3.13). No terminal PowerShell do VS Code, dentro da pasta do projeto:
+Requer Python 3.12 ou superior. No terminal PowerShell do VS Code, dentro da pasta do projeto:
 
 ```powershell
 python --version
@@ -45,21 +45,20 @@ Em Linux/macOS, substitua `.\.venv\Scripts\python.exe` por `./.venv/bin/python`.
 
 | Arquivo | Finalidade |
 |---|---|
-| `modelo.py` | Malha, matriz esparsa, fonte, condições de contorno e parâmetros térmicos. |
-| `metodos.py` | Jacobi, Gauss-Seidel, SOR, solução direta, bissecção e secante. |
-| `experimentos.py` | Experimentos dos eixos A–E e registro dos resultados. |
-| `graficos.py` | Geração de figuras a partir dos resultados registrados. |
-| `executar.py` | Ponto de entrada para executar todo o projeto. |
-| `tests/test_modelo.py` | Testes numéricos automatizados. |
-| `docs/metodologia.md` | Derivação, configuração, métricas, hipóteses e limitações. |
-| `docs/referencias.md` | Auditoria bibliográfica e relação entre fontes e implementação. |
-| `docs/referencias.bib` | Metadados bibliográficos para o futuro artigo. |
-| `resultados/` | Resultados da execução de validação: CSV, configuração, campos térmicos e PNGs. |
-| `execucao_validacao.log` | Saída real da execução inicial completa (última revisão). |
-| `.github/workflows/testes.yml` | Execução automatizada do projeto no GitHub Actions, após publicação. |
+| `modelo.py` | Malha, matriz esparsa, fonte, condições de contorno e parâmetros térmicos |
+| `metodos.py` | Jacobi, Gauss-Seidel, SOR, solução direta, bissecção e secante |
+| `experimentos.py` | Experimentos dos eixos A–E e registro dos resultados |
+| `graficos.py` | Geração de figuras a partir dos resultados registrados |
+| `executar.py` | Ponto de entrada para executar todo o projeto |
+| `tests/test_modelo.py` | Testes numéricos automatizados |
+| `docs/metodologia.md` | Derivação, configuração, métricas, hipóteses e limitações |
+| `docs/referencias.md` | Auditoria bibliográfica e relação entre fontes e implementação |
+| `docs/referencias.bib` | Metadados bibliográficos para o futuro artigo |
+| `resultados/` | Resultados da execução de validação: CSV, configuração, campos térmicos e PNGs |
+| `execucao_validacao.log` | Saída real da execução inicial completa (última revisão) |
+| `.github/workflows/testes.yml` | Execução automatizada do projeto no GitHub Actions |
 
 ## Resultados e reprodução
 
-Os CSVs preservam a precisão computacional; o arredondamento para publicação deve ser feito somente na apresentação. `resultados/configuracao.json` registra parâmetros, malhas, ambiente e bibliotecas. Tempos são medianas de três execuções dos solvers lineares, limitando as bibliotecas BLAS a uma thread; podem mudar com hardware, versão e carga do sistema. A contagem dos métodos de zeros é referente ao refinamento, não inclui a fase de isolamento nem a verificação final. A referência nas malhas grandes é a solução direta esparsa, enquanto `numpy.linalg.solve` é usado nas pequenas. Os métodos iterativos são implementados, sem chamar solvers iterativos prontos.
+Os CSVs preservam a precisão computacional, `resultados/configuracao.json` registra parâmetros, malhas, ambiente e bibliotecas. Tempos são medianas de três execuções dos solvers lineares, limitando as bibliotecas BLAS a uma thread; podem mudar com hardware, versão e carga do sistema. A referência nas malhas grandes é a solução direta esparsa, enquanto `numpy.linalg.solve` é usado nas pequenas. Os métodos iterativos são implementados, sem chamar solvers iterativos prontos.
 
-As figuras em `resultados/figuras/` foram geradas automaticamente e podem ser inseridas no artigo. Ver `docs/metodologia.md` para associá-las aos objetivos e interpretar as métricas. A execução do GitHub Actions ainda depende do envio do repositório ao GitHub.
