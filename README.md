@@ -45,18 +45,18 @@ Em Linux/macOS, substitua `.\.venv\Scripts\python.exe` por `./.venv/bin/python`.
 
 | Arquivo | Finalidade |
 |---|---|
-| `modelo.py` | Malha, matriz esparsa, fonte, condições de contorno e parâmetros térmicos. |
-| `metodos.py` | Jacobi, Gauss-Seidel, SOR, solução direta, bissecção e secante. |
-| `experimentos.py` | Experimentos dos eixos A–E e registro dos resultados. |
-| `graficos.py` | Geração de figuras a partir dos resultados registrados. |
-| `executar.py` | Ponto de entrada para executar todo o projeto. |
-| `tests/test_modelo.py` | Testes numéricos automatizados. |
-| `docs/metodologia.md` | Derivação, configuração, métricas, hipóteses e limitações. |
-| `docs/referencias.md` | Auditoria bibliográfica e relação entre fontes e implementação. |
-| `docs/referencias.bib` | Metadados bibliográficos para o futuro artigo. |
-| `resultados/` | Resultados da execução de validação: CSV, configuração, campos térmicos e PNGs. |
-| `execucao_validacao.log` | Saída real da execução inicial completa (última revisão). |
-| `.github/workflows/testes.yml` | Execução automatizada do projeto no GitHub Actions, após publicação. |
+| `modelo.py` | Malha, matriz esparsa, fonte, condições de contorno e parâmetros térmicos |
+| `metodos.py` | Jacobi, Gauss-Seidel, SOR, solução direta, bissecção e secante |
+| `experimentos.py` | Experimentos dos eixos A–E e registro dos resultados |
+| `graficos.py` | Geração de figuras a partir dos resultados registrados |
+| `executar.py` | Ponto de entrada para executar todo o projeto |
+| `tests/test_modelo.py` | Testes numéricos automatizados |
+| `docs/metodologia.md` | Derivação, configuração, métricas, hipóteses e limitações |
+| `docs/referencias.md` | Auditoria bibliográfica e relação entre fontes e implementação |
+| `docs/referencias.bib` | Metadados bibliográficos para o futuro artigo |
+| `resultados/` | Resultados da execução de validação: CSV, configuração, campos térmicos e PNGs |
+| `execucao_validacao.log` | Saída real da execução inicial completa (última revisão) |
+| `.github/workflows/testes.yml` | Execução automatizada do projeto no GitHub Actions |
 
 ## Resultados e reprodução
 
